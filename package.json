@@ -1,0 +1,50 @@
+{
+  "name": "devin-clone",
+  "version": "1.0.0",
+  "description": "Autonomous coding agent like Devin AI",
+  "main": "dist/index.js",
+  "bin": {
+    "devin": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "cli": "node dist/cli.js",
+    "dev": "ts-node src/index.ts",
+    "dev:cli": "ts-node src/cli.ts",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": [
+    "devin",
+    "ai",
+    "autonomous",
+    "coding",
+    "agent",
+    "claude"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@types/glob": "^8.1.0",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "diff": "^5.2.0",
+    "fs-extra": "^11.2.0",
+    "glob": "^13.0.6",
+    "inquirer": "^9.2.12",
+    "ora": "^5.4.1",
+    "simple-git": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/diff": "^5.0.9",
+    "@types/fs-extra": "^11.0.4",
+    "@types/inquirer": "^9.0.9",
+    "@types/jest": "^29.5.11",
+    "@types/node": "^20.11.5",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
